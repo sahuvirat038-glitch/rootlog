@@ -6,7 +6,7 @@ from jose import jwt, JWTError
 from uuid import UUID
 
 from app.database import async_session
-from app.config import settings
+from app.config.settings import settings
 from app.models.user import User
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="auth/login")
